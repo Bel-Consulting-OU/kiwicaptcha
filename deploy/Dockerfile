@@ -17,7 +17,7 @@
 # tag stays alongside the digest for readability; bump BOTH deliberately
 # in lockstep (tools/ci/deploy-image-pin-check.sh rejects any unpinned
 # FROM/image: in deploy/).
-FROM php:8.4-cli-alpine@sha256:7a8ab5b60ecd4aa1a1e47120390b5d044c11a8067936e496cdde89040d857c80
+FROM php:8.6-cli-alpine@sha256:19c9ad299d11db9b15a2198c1e5aa8345b1907f0ac48731f50cf024d2b64221e
 
 # The sha384 of https://getcomposer.org/installer, pinned in the build
 # argument and verified before the installer runs; bump the value in
